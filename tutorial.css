@@ -1,0 +1,79 @@
+/* Tutorial layers are confined to the same 390 × 844 game frame. */
+[data-tutorial-stage] { position: absolute; z-index: 100; inset: 0; overflow: auto; padding: 18px 16px 22px; background: #f5faff url('assets/game-background.svg') center / cover; color: #1e3a5f; overscroll-behavior: contain; }
+.tutorial-heading { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 14px; padding-right: 46px; }
+.tutorial-heading h1 { margin: 0; font-size: 25px; }
+.tutorial-heading .eyebrow { font-size: 10px; }
+.tutorial-badge { flex: none; padding: 4px 6px; border-radius: 6px; background: #eaf2ff; color: #2563eb; font-size: 9px; }
+[data-tutorial-stage] button { cursor: pointer; }
+[data-tutorial-stage] button:disabled { cursor: default; }
+[data-tutorial-stage] .primary-button, .tutorial-blue, .tutorial-home { display: block; width: 100%; min-height: 44px; margin-top: 9px; padding: 10px 8px; border-radius: 12px; font-size: 15px; font-weight: 800; }
+.tutorial-blue { border: 1px solid #2563eb; background: linear-gradient(135deg, #3b82f6, #1d4ed8); color: #fff; }
+.tutorial-wheel, .tutorial-build-panel { margin-bottom: 10px; padding: 12px; }
+.tutorial-wheel-preview { padding: 14px; border: 1px solid #cbdcf3; border-radius: 12px; background: #f1f6fc; }
+.tutorial-wheel-preview span { display: block; margin-top: 4px; font-size: 11px; color: #8290a3; }
+.tutorial-budget { margin: 9px 0; font-size: 12px; text-align: center; }
+.tutorial-budget b, .tutorial-summary b { color: #f97316; font-size: 17px; }
+.tutorial-summary { display: flex; gap: 4px; align-items: center; margin-bottom: 8px; font-size: 11px; }
+.tutorial-summary span { margin-left: auto; }
+.tutorial-body { position: relative; height: 292px; border: 1px solid #d9e2ee; border-radius: 15px; background: #fff; padding: 6px; }
+.tutorial-body img { position: absolute; top: 7px; left: 50%; transform: translateX(-50%); width: 106px; height: 277px; object-fit: contain; }
+.tutorial-attributes { display: grid; grid-template-columns: 79px 79px; justify-content: space-between; grid-template-rows: repeat(5, 52px); gap: 5px; }
+.tutorial-body-attr { z-index: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 1px solid #cbd8eb; border-top: 3px solid #cbd8eb; border-radius: 8px; background: #fff; font-size: 10px; }
+.tutorial-body-attr b { color: #f97316; font-size: 15px; }
+.tutorial-body-attr small { max-width: 70px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: #8290a3; font-size: 8px; }
+.tutorial-body-attr.is-locked { border-color: #f97316; background: #fff7ed; }
+.tutorial-modal-wrap { position: absolute; inset: 0; display: grid; align-items: center; padding: 12px; background: #16223580; overflow: hidden; }
+.tutorial-attribute-modal { max-height: 810px; padding: 16px 12px 12px; }
+.tutorial-attribute-modal .modal-cancel { z-index: 2; }
+.tutorial-modal-heading { position: relative; min-height: 96px; padding-top: 12px; }
+.tutorial-modal-heading h2 { max-width: 200px; font-size: 21px; }
+.tutorial-replace { position: absolute; right: 21px; bottom: 0; width: 140px; min-height: 36px; margin: 0; padding: 5px; font-size: 10px; line-height: 1.4; }
+.tutorial-replace:disabled { opacity: .35; }
+.tutorial-modal-hint { margin: 8px 0; font-size: 11px; font-weight: 700; }
+[data-tutorial-stage] .modal-attributes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+[data-tutorial-stage] .modal-attribute { min-height: 74px; padding: 8px; text-align: left; }
+[data-tutorial-stage] .modal-attribute span, [data-tutorial-stage] .modal-attribute small { display: block; }
+[data-tutorial-stage] .modal-attribute strong { font-size: 23px; }
+[data-tutorial-stage] .modal-attribute small { font-size: 9px; }
+.tutorial-modal-budget { margin: 8px 0 0; text-align: center; font-size: 11px; color: #8290a3; }
+.tutorial-seasons { display: grid; gap: 12px; }
+.tutorial-seasons .season-button { display: block; padding: 18px; text-align: left; background: white; }
+.tutorial-seasons span { display: block; margin-top: 6px; font-size: 13px; }
+.tutorial-teams { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 14px 0; }
+.tutorial-teams div { flex: 1; padding: 16px 6px; text-align: center; background: #fff0e4; border-radius: 16px; }
+.tutorial-teams div:last-child { background: #eaf2ff; }
+.tutorial-teams strong { font-size: 20px; }
+.tutorial-teams small { display: block; margin-top: 6px; color: #8290a3; font-size: 11px; }
+.tutorial-roster { padding: 0; overflow: hidden; }
+.tutorial-roster-head { padding: 12px; color: #8290a3; font-size: 11px; background: #eef3f9; }
+.tutorial-roster-row { display: grid; grid-template-columns: 65px 1fr 30px; align-items: center; gap: 8px; padding: 9px; border-top: 1px solid #e5edf6; }
+.tutorial-roster-row small { font-size: 11px; }
+.tutorial-roster-row b { color: #f97316; font-size: 17px; }
+.tutorial-roster-button { min-height: 42px; padding: 8px; border: 1px solid #fed7aa; border-radius: 10px; background: #fff7ed; color: #ea580c; text-align: left; font-size: 12px; font-weight: 700; }
+.tutorial-roster-button.is-picked { background: #f97316; color: #fff; }
+.tutorial-saved-card { display: flex; align-items: center; gap: 20px; padding: 18px; width: 100%; border: 1px solid #d9e2ee; border-radius: 16px; background: white; text-align: left; }
+.tutorial-saved-card img { height: 130px; width: 60px; object-fit: contain; }
+.tutorial-saved-card strong, .tutorial-saved-card small, .tutorial-saved-card b { display: block; margin-top: 7px; }
+.tutorial-saved-card b { color: #f97316; }
+.tutorial-live { display: flex; flex-direction: column; height: 804px; min-height: 0; }
+.tutorial-live .eyebrow { padding-right: 48px; }
+.tutorial-live .live-score { flex-shrink: 0; }
+.tutorial-live .tutorial-feed { flex: 1; min-height: 0; max-height: none; padding-top: 10px; }
+.tutorial-feed .live-event p { font-size: 13px; }
+.tutorial-feed .live-choice { margin-top: 8px; }
+.tutorial-feed .choice-grid button { min-height: 48px; font-size: 12px; }
+.tutorial-result { margin-top: 24px; text-align: center; }
+.tutorial-result p { font-size: 13px; line-height: 1.65; }
+.tutorial-home { background: white; color: #1e3a5f; box-shadow: 0 6px 14px #1e3a5f12; }
+.tutorial-overlay { position: absolute; z-index: 110; inset: 0; overflow: hidden; pointer-events: none; }
+.tutorial-spotlight { position: absolute; border: 3px solid #f97316; border-radius: 14px; box-shadow: 0 0 0 1600px #142338a3; pointer-events: none; }
+.tutorial-overlay.is-centered { background: #142338a3; }
+.tutorial-overlay.is-centered .tutorial-spotlight { display: none; }
+.tutorial-guide { position: absolute; width: 330px; max-width: calc(100% - 24px); padding: 17px; border: 1px solid #fed7aa; border-radius: 16px; background: #fff; color: #1e3a5f; box-shadow: 0 12px 32px #16223540; pointer-events: auto; }
+.tutorial-guide small { color: #f97316; font-size: 10px; font-weight: 800; }
+.tutorial-guide .tutorial-click-hint { display: block; margin-top: 10px; }
+.tutorial-guide h2 { margin: 7px 0; font-size: 19px; }
+.tutorial-guide p { margin: 0; font-size: 12px; line-height: 1.7; }
+.tutorial-guide button { display: block; width: 100%; margin-top: 12px; padding: 10px; border: 0; border-radius: 10px; background: #f97316; color: #fff; font-size: 14px; font-weight: 800; }
+.tutorial-skip { position: absolute; top: 6px; right: 6px; border: 1px solid #cbd8eb; border-radius: 8px; padding: 6px 8px; background: #fff; color: #617087; font-size: 11px; pointer-events: auto; }
+.tutorial-ad-count { display: block; color: #2563eb; margin-top: 12px; font-size: 24px; font-weight: 800; }

@@ -1,0 +1,209 @@
+/* Player-mode shot meter. Hard-line styling to match the game shell. */
+body.shot-meter-open { overflow: hidden; }
+
+.shot-meter-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 12px 12px calc(12px + env(safe-area-inset-bottom, 0px));
+  background: rgba(10, 14, 20, .48);
+  font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #111;
+}
+
+.shot-meter-panel {
+  width: 100%;
+  max-width: 348px;
+  padding: 14px;
+  background: #fff;
+  border: 3px solid #111;
+  box-shadow: 6px 6px 0 #111;
+  animation: shot-meter-in .16s ease-out;
+}
+
+@keyframes shot-meter-in {
+  from { transform: translateY(14px); opacity: .3; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.shot-meter-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.shot-meter-eyebrow {
+  margin: 0 0 3px;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .14em;
+  color: #6f6a61;
+}
+
+.shot-meter-title {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.05;
+  letter-spacing: -.03em;
+}
+
+.shot-meter-grade {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 2px solid #111;
+  background: #f1ede4;
+  font-size: 15px;
+  font-weight: 900;
+  box-shadow: 2px 2px 0 #111;
+}
+.shot-meter-grade.grade-a { background: #ffd400; }
+.shot-meter-grade.grade-b { background: #2f6fed; color: #fff; }
+.shot-meter-grade.grade-c { background: #ff8a1f; }
+.shot-meter-grade.grade-d { background: #e64b3c; color: #fff; }
+
+.shot-meter-chance {
+  margin: 9px 0 8px;
+  font-size: 10px;
+  font-weight: 800;
+  color: #6f6a61;
+}
+.shot-meter-chance b { color: #111; font-size: 12px; }
+
+.shot-meter-track {
+  position: relative;
+  height: 38px;
+  border: 3px solid #111;
+  background: #e64b3c;
+  overflow: visible;
+  touch-action: none;
+}
+
+.shot-meter-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+.shot-meter-zone.effective { background: #2f6fed; }
+.shot-meter-zone.gold { background: #ffd400; }
+
+.shot-meter-pointer {
+  position: absolute;
+  top: -8px;
+  bottom: -8px;
+  width: 4px;
+  margin-left: -2px;
+  background: #111;
+  box-shadow: 0 0 0 2px #fff;
+  z-index: 4;
+  pointer-events: none;
+}
+.shot-meter-pointer::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 8px solid #111;
+}
+
+.shot-meter-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 7px;
+  font-size: 10px;
+  font-weight: 800;
+  color: #6f6a61;
+}
+.shot-meter-meta b { color: #111; }
+.shot-meter-pressure {
+  margin-left: auto;
+  color: #e64b3c;
+  opacity: 0;
+}
+.shot-meter-pressure.is-on { opacity: 1; animation: shot-meter-pulse .7s ease-in-out infinite alternate; }
+
+@keyframes shot-meter-pulse {
+  from { opacity: .55; }
+  to { opacity: 1; }
+}
+
+.shot-meter-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 7px;
+  font-size: 9px;
+  font-weight: 800;
+  color: #6f6a61;
+}
+.shot-meter-legend span::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 3px;
+  border: 1px solid #111;
+  vertical-align: -1px;
+}
+.shot-meter-legend .is-blue::before { background: #2f6fed; }
+.shot-meter-legend .is-gold::before { background: #ffd400; }
+.shot-meter-legend .is-red::before { background: #e64b3c; }
+
+.shot-meter-bottom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.shot-meter-timer {
+  flex: 0 0 auto;
+  font-size: 11px;
+  font-weight: 900;
+  color: #6f6a61;
+}
+.shot-meter-timer b { font-size: 18px; color: #111; }
+.shot-meter-timer.is-pressure b { color: #e64b3c; }
+
+.shot-meter-fire {
+  flex: 1 1 auto;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 3px solid #111;
+  background: #ff8a1f;
+  color: #111;
+  font: 900 17px/1 system-ui, sans-serif;
+  box-shadow: 4px 4px 0 #111;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+}
+.shot-meter-fire:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #111; }
+.shot-meter-fire:disabled { opacity: .55; cursor: default; transform: none; box-shadow: 4px 4px 0 #111; }
+
+.shot-meter-feedback {
+  min-height: 17px;
+  margin: 10px 0 0;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .01em;
+  color: #6f6a61;
+}
+.shot-meter-feedback.is-gold { color: #a77d00; }
+.shot-meter-feedback.is-blue { color: #2f6fed; }
+.shot-meter-feedback.is-red { color: #e64b3c; }
+
+.shot-meter-panel.is-flash-gold { box-shadow: 0 0 0 4px #ffd400, 6px 6px 0 #111; }
+.shot-meter-panel.is-flash-green { box-shadow: 0 0 0 4px #2f6fed, 6px 6px 0 #111; }
+.shot-meter-panel.is-flash-red { box-shadow: 0 0 0 4px #e64b3c, 6px 6px 0 #111; }

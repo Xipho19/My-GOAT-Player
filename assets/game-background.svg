@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="195" y1="0" x2="195" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#edf7ff"/>
+      <stop offset="0.68" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f5faff"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="0" cy="0" r="1" gradientTransform="translate(344 765) rotate(132) scale(91)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d7e9ff"/>
+      <stop offset="0.72" stop-color="#b8d3f2"/>
+      <stop offset="1" stop-color="#98bce7"/>
+    </radialGradient>
+    <clipPath id="ballClip"><circle cx="344" cy="765" r="83"/></clipPath>
+  </defs>
+  <rect width="390" height="844" fill="url(#bg)"/>
+  <path d="M-42 711C78 680 191 668 431 711" stroke="#d9eafb" stroke-width="8" opacity=".8"/>
+  <path d="M-55 780C64 660 183 637 430 704" stroke="#c9def6" stroke-width="7" opacity=".72"/>
+  <path d="M-35 825C87 693 225 677 433 750" stroke="#d8e9fa" stroke-width="6" opacity=".8"/>
+  <circle cx="344" cy="765" r="83" fill="url(#ball)" opacity=".88"/>
+  <g clip-path="url(#ballClip)" stroke="#6f9ed6" stroke-width="7" opacity=".65">
+    <path d="M269 735C302 765 340 782 426 792"/>
+    <path d="M289 684C335 728 361 784 362 851"/>
+    <path d="M407 693C364 727 334 761 322 847"/>
+    <path d="M267 806C310 785 366 755 424 735"/>
+  </g>
+</svg>

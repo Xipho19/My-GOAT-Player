@@ -1,0 +1,28 @@
+/* 比赛动画 Canvas 宿主 */
+.match-slot {
+  flex: 0 0 auto;
+  margin: 6px 0 8px;
+  overflow: hidden;
+  border: 3px solid var(--ink, #101114);
+  background: #1c1410;
+  box-shadow: 4px 4px 0 var(--ink, #101114);
+  line-height: 0;
+}
+
+.match-slot:empty {
+  display: none;
+}
+
+.match-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1c1410;
+  pointer-events: none;
+}
+
+/* 动画占位后，文字直播仍保留可滚动空间 */
+.history-game-screen .live-feed {
+  flex: 1 1 0;
+  min-height: 90px;
+}

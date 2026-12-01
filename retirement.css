@@ -1,0 +1,572 @@
+/* Retirement screen — hard-line redesign. Loaded after styles.css/hard-ui.css. */
+.retirement-screen.retirement-summary.retirement-page {
+  min-height: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  padding: 14px !important;
+  background: #f6f2e9 !important;
+  color: #111 !important;
+  border-top: 6px solid #e64b3c;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+.retirement-page * { box-sizing: border-box; }
+.overview-screen.retirement-page {
+  min-height: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  padding: 14px !important;
+  background: #f6f2e9 !important;
+  color: #111 !important;
+  border-top: 6px solid #e64b3c;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+.overview-screen.career-overview-page .retirement-hero h1::before { content: none !important; }
+.retirement-page .eyebrow {
+  margin: 0;
+  color: #6f6a61 !important;
+  font-size: 9px !important;
+  font-weight: 900 !important;
+  letter-spacing: .15em !important;
+}
+
+.retirement-page .retirement-hero { margin: 0 0 13px; }
+.retirement-page .retirement-hero-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+.retirement-page .retirement-stamp {
+  flex: 0 0 auto;
+  padding: 3px 6px;
+  border: 2px solid #e64b3c;
+  color: #e64b3c !important;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .12em;
+  transform: rotate(-2deg);
+}
+.retirement-page .retirement-hero h1 {
+  margin: 0 !important;
+  color: #111 !important;
+  font-size: 44px !important;
+  font-weight: 950 !important;
+  line-height: .9 !important;
+  letter-spacing: -.06em !important;
+}
+.retirement-page .retirement-hero h1::after { content: none !important; }
+.retirement-page .retirement-hero h1 .hl {
+  display: inline-block;
+  padding: 0 6px 2px;
+  background: #ffd400;
+  border: 3px solid #111;
+  box-shadow: 4px 4px 0 #111;
+  transform: rotate(-1deg);
+}
+.retirement-page .retirement-player-line {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 14px;
+  padding: 8px 0 9px;
+  border-bottom: 3px solid #111;
+}
+.retirement-page .retirement-player-line strong { font-size: 16px; letter-spacing: -.02em; }
+.retirement-page .retirement-player-line > span { font-size: 10px; font-weight: 800; color: #6f6a61; }
+.retirement-page .retirement-ovr {
+  margin-left: auto;
+  padding: 3px 6px;
+  background: #2f6fed;
+  color: #fff !important;
+  border: 2px solid #111;
+  box-shadow: 2px 2px 0 #111;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .04em;
+}
+
+.retirement-page .retirement-section-tag {
+  display: inline-block;
+  padding: 3px 6px;
+  background: #fff;
+  border: 2px solid #111;
+  box-shadow: 2px 2px 0 #111;
+  color: #111;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .12em;
+}
+
+.retirement-page .retirement-peak-card {
+  position: relative;
+  margin: 0 0 12px;
+  padding: 12px;
+  background: #ff8a1f !important;
+  border: 3px solid #111 !important;
+  border-radius: 0 !important;
+  box-shadow: 6px 6px 0 #111 !important;
+  overflow: hidden;
+}
+.retirement-page .retirement-peak-watermark {
+  position: absolute;
+  right: -12px;
+  bottom: -24px;
+  color: rgba(255,255,255,.15);
+  font-size: 88px;
+  font-weight: 900;
+  letter-spacing: -.1em;
+  pointer-events: none;
+}
+.retirement-page .retirement-peak-head {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.retirement-page .retirement-peak-head h2 {
+  margin: 0 !important;
+  color: #111 !important;
+  font-size: 29px !important;
+  line-height: 1 !important;
+  letter-spacing: -.04em;
+}
+.retirement-page .retirement-peak-head span { color: #111 !important; font-size: 9px; font-weight: 900; letter-spacing: .06em; }
+.retirement-page .retirement-peak-stats {
+  position: relative;
+  z-index: 1;
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  margin: 13px 0 10px !important;
+  border-top: 2px solid #111;
+  border-bottom: 2px solid #111;
+}
+.retirement-page .retirement-peak-stats > div {
+  padding: 8px 5px !important;
+  text-align: center;
+  border-left: 2px solid #111;
+}
+.retirement-page .retirement-peak-stats > div:first-child { border-left: 0; }
+.retirement-page .retirement-peak-stats strong {
+  display: block !important;
+  color: #111 !important;
+  font-size: 31px !important;
+  font-weight: 950 !important;
+  line-height: 1 !important;
+  letter-spacing: -.04em;
+}
+.retirement-page .retirement-peak-stats span {
+  display: block !important;
+  margin-top: 4px !important;
+  color: #111 !important;
+  font-size: 9px !important;
+  font-weight: 900 !important;
+}
+.retirement-page .retirement-peak-honors {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.retirement-page .retirement-peak-honors .award-pill {
+  display: inline-block !important;
+  padding: 4px 6px !important;
+  background: #fff !important;
+  border: 2px solid #111 !important;
+  border-radius: 0 !important;
+  box-shadow: 2px 2px 0 #111;
+  color: #111 !important;
+  font-size: 9px !important;
+  font-weight: 900 !important;
+}
+.retirement-page .retirement-peak-empty { color: #111; font-size: 9px; font-weight: 900; }
+
+.retirement-page .retirement-averages {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin: 0 0 14px;
+  padding: 8px 10px;
+  background: #111 !important;
+  border: 3px solid #111;
+  box-shadow: 4px 4px 0 #e64b3c;
+}
+.retirement-page .retirement-avg-label { color: #ffd400 !important; font-size: 8px; font-weight: 900; letter-spacing: .12em; }
+.retirement-page .retirement-averages > div { text-align: center; }
+.retirement-page .retirement-averages b { display: block; color: #fff !important; font-size: 16px; line-height: 1; }
+.retirement-page .retirement-averages span { display: block; margin-top: 2px; color: #cfc9bb !important; font-size: 8px; font-weight: 800; }
+
+.retirement-page .retirement-panel {
+  margin: 0 0 14px;
+  padding: 12px;
+  background: #fff !important;
+  border: 3px solid #111 !important;
+  border-radius: 0 !important;
+  box-shadow: 6px 6px 0 #111 !important;
+}
+.retirement-page .retirement-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 9px;
+}
+.retirement-page .retirement-section-head h2 {
+  margin: 0 !important;
+  color: #111 !important;
+  font-size: 17px !important;
+  line-height: 1.15 !important;
+  letter-spacing: -.02em;
+}
+.retirement-page .retirement-count {
+  padding: 2px 5px;
+  background: #fbf8f1;
+  border: 2px solid #111;
+  color: #111;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .08em;
+}
+.retirement-page .retirement-note {
+  margin: -3px 0 9px !important;
+  color: #6f6a61 !important;
+  font-size: 8px !important;
+  font-weight: 800 !important;
+  letter-spacing: .02em;
+}
+
+.retirement-page .retirement-totals-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 7px !important;
+  margin: 0 !important;
+}
+.retirement-page .retirement-total-cell {
+  min-width: 0;
+  padding: 8px !important;
+  background: #fbf8f1 !important;
+  border: 2px solid #111 !important;
+  border-radius: 0 !important;
+  text-align: left !important;
+  box-shadow: none !important;
+}
+.retirement-page .retirement-total-cell span {
+  display: block;
+  margin: 0 !important;
+  color: #6f6a61 !important;
+  font-size: 8px !important;
+  font-weight: 900 !important;
+  letter-spacing: .06em;
+}
+.retirement-page .retirement-total-cell strong {
+  display: block !important;
+  margin-top: 2px !important;
+  color: #e64b3c !important;
+  font-size: 23px !important;
+  font-weight: 950 !important;
+  line-height: 1 !important;
+  letter-spacing: -.03em;
+  font-variant-numeric: tabular-nums;
+}
+.retirement-page .retirement-total-cell:nth-child(2) strong { color: #2f6fed !important; }
+.retirement-page .retirement-total-cell:nth-child(3) strong { color: #ff8a1f !important; }
+.retirement-page .retirement-total-cell:nth-child(4) strong { color: #111 !important; }
+.retirement-page .retirement-total-cell:nth-child(5) strong { color: #2f6fed !important; }
+.retirement-page .retirement-total-cell:nth-child(6) strong { color: #e64b3c !important; }
+
+.retirement-page .retirement-honor-group {
+  padding: 9px 0 8px;
+  border-top: 2px solid #111;
+}
+.retirement-page .retirement-honor-group:first-of-type { padding-top: 0; border-top: 0; }
+.retirement-page .retirement-honor-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 7px !important;
+  color: #111 !important;
+  font-size: 10px !important;
+  font-weight: 900 !important;
+  letter-spacing: .05em;
+}
+.retirement-page .retirement-honor-group h3::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: #e64b3c;
+  border: 1px solid #111;
+}
+.retirement-page .retirement-honor-group.tone-blue h3::before { background: #2f6fed; }
+.retirement-page .retirement-honor-group.tone-orange h3::before { background: #ff8a1f; }
+.retirement-page .retirement-honor-group .award-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.retirement-page .retirement-honors-panel .award-pill {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 7px !important;
+  background: #fff !important;
+  border: 2px solid #111 !important;
+  border-radius: 0 !important;
+  box-shadow: 2px 2px 0 #111;
+  color: #111 !important;
+  font-size: 10px !important;
+  font-weight: 900 !important;
+}
+.retirement-page .retirement-honors-panel .award-pill b { color: #e64b3c; font-size: 11px; }
+.retirement-page .retirement-honors-panel .award-pill.tone-blue b { color: #2f6fed; }
+.retirement-page .retirement-honors-panel .award-pill.tone-orange b { color: #ff8a1f; }
+.retirement-page .retirement-no-honors {
+  padding: 14px 10px;
+  border: 2px dashed #111;
+  color: #6f6a61;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.retirement-page .retirement-legacy-block {
+  position: relative;
+  margin: 0 0 16px;
+  padding: 14px;
+  background: #111 !important;
+  border: 3px solid #111 !important;
+  border-radius: 0 !important;
+  box-shadow: 6px 6px 0 #e64b3c !important;
+  color: #fff !important;
+  overflow: hidden;
+}
+.retirement-page .retirement-legacy-block .eyebrow { color: #ffd400 !important; margin-bottom: 7px; }
+.retirement-page .retirement-legacy-block h2 {
+  position: relative;
+  z-index: 1;
+  margin: 0 !important;
+  color: #fff !important;
+  font-size: 24px !important;
+  line-height: 1.25 !important;
+  letter-spacing: -.03em;
+}
+.retirement-page .retirement-legacy-tag {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  margin-top: 11px;
+  padding: 3px 6px;
+  border: 2px solid #ffd400;
+  color: #ffd400 !important;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .12em;
+}
+.retirement-page .retirement-watermark {
+  position: absolute;
+  right: -8px;
+  bottom: -20px;
+  color: rgba(255,255,255,.08);
+  font-size: 70px;
+  font-weight: 900;
+  letter-spacing: -.08em;
+  pointer-events: none;
+}
+
+.retirement-page .retirement-actions {
+  display: grid !important;
+  gap: 8px;
+  padding-bottom: 2px;
+}
+.retirement-page .retirement-actions .save-player-button,
+.retirement-page .retirement-actions .retirement-secondary {
+  display: block !important;
+  width: 100% !important;
+  min-height: 0;
+  margin: 0 !important;
+  padding: 13px 10px !important;
+  border: 3px solid #111 !important;
+  border-radius: 0 !important;
+  color: #111 !important;
+  font: 900 15px/1 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif !important;
+  box-shadow: 4px 4px 0 #111 !important;
+  text-align: center;
+  cursor: pointer;
+}
+.retirement-page .retirement-actions .save-player-button {
+  background: #ff8a1f !important;
+  color: #111 !important;
+}
+.retirement-page .retirement-actions .save-player-button::before,
+.retirement-page .retirement-actions .save-player-button::after { content: none !important; }
+.retirement-page .retirement-actions .retirement-secondary {
+  background: #fff !important;
+  color: #111 !important;
+}
+.retirement-page .retirement-actions .save-player-button:active,
+.retirement-page .retirement-actions .retirement-secondary:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #111 !important;
+}
+
+.overview-headline-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+.overview-headline-cell {
+  min-width: 0;
+  padding: 8px;
+  background: #fbf8f1;
+  border: 2px solid #111;
+}
+.overview-headline-cell span {
+  display: block;
+  color: #6f6a61;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: .06em;
+  white-space: nowrap;
+}
+.overview-headline-cell strong {
+  display: block;
+  margin-top: 2px;
+  color: #e64b3c;
+  font-size: 20px;
+  font-weight: 950;
+  line-height: 1;
+  letter-spacing: -.03em;
+  font-variant-numeric: tabular-nums;
+}
+.overview-headline-cell.tone-blue strong { color: #2f6fed; }
+.overview-headline-cell.tone-orange strong { color: #ff8a1f; }
+.overview-headline-cell.tone-ink strong { color: #111; }
+
+.overview-stat-group {
+  padding: 9px 0 8px;
+  border-top: 2px solid #111;
+}
+.overview-stat-group:first-of-type { padding-top: 0; border-top: 0; }
+.overview-stat-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 6px;
+  color: #111;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .05em;
+}
+.overview-stat-group h3::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: #e64b3c;
+  border: 1px solid #111;
+}
+.overview-stat-group:nth-of-type(2) h3::before { background: #2f6fed; }
+.overview-stat-group:nth-of-type(3) h3::before { background: #ff8a1f; }
+.overview-record-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 16px;
+}
+.overview-record-col { min-width: 0; }
+.overview-record-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 9px;
+}
+.overview-record-row span { color: #6f6a61; font-weight: 800; }
+.overview-record-row b {
+  color: #111;
+  font-size: 10px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.overview-honor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.overview-honor {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 7px 8px;
+  background: #fff;
+  border: 2px solid #111;
+  box-shadow: 2px 2px 0 #111;
+}
+.overview-honor::before {
+  content: "";
+  flex: 0 0 6px;
+  width: 6px;
+  height: 6px;
+  background: #e64b3c;
+  border: 1px solid #111;
+}
+.overview-honor span {
+  flex: 1;
+  min-width: 0;
+  color: #111;
+  font-size: 9px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+.overview-honor b {
+  flex: 0 0 auto;
+  color: #e64b3c;
+  font-size: 13px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+.overview-honor.tone-blue::before { background: #2f6fed; }
+.overview-honor.tone-blue b { color: #2f6fed; }
+.overview-honor.tone-orange::before { background: #ff8a1f; }
+.overview-honor.tone-orange b { color: #ff8a1f; }
+.overview-no-honors {
+  grid-column: 1 / -1;
+  padding: 14px 10px;
+  border: 2px dashed #111;
+  color: #6f6a61;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.retirement-page .retirement-actions .overview-retire-button {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 13px 10px !important;
+  border: 3px solid #111 !important;
+  border-radius: 0 !important;
+  background: #ff8a1f !important;
+  color: #111 !important;
+  font: 900 15px/1 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif !important;
+  box-shadow: 4px 4px 0 #111 !important;
+  text-align: center;
+  cursor: pointer;
+}
+.retirement-page .retirement-actions .overview-retire-button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #111 !important;
+}
+
+@media (max-width: 360px) {
+  .retirement-page .retirement-hero h1 { font-size: 39px !important; }
+  .retirement-page .retirement-total-cell strong { font-size: 21px !important; }
+}
