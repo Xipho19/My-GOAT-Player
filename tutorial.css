@@ -16,7 +16,6 @@
 .tutorial-summary { display: flex; gap: 4px; align-items: center; margin-bottom: 8px; font-size: 11px; }
 .tutorial-summary span { margin-left: auto; }
 .tutorial-body { position: relative; height: 292px; border: 1px solid #d9e2ee; border-radius: 15px; background: #fff; padding: 6px; }
-.tutorial-body img { position: absolute; top: 7px; left: 50%; transform: translateX(-50%); width: 106px; height: 277px; object-fit: contain; }
 .tutorial-attributes { display: grid; grid-template-columns: 79px 79px; justify-content: space-between; grid-template-rows: repeat(5, 52px); gap: 5px; }
 .tutorial-body-attr { z-index: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 1px solid #cbd8eb; border-top: 3px solid #cbd8eb; border-radius: 8px; background: #fff; font-size: 10px; }
 .tutorial-body-attr b { color: #f97316; font-size: 15px; }
@@ -52,7 +51,6 @@
 .tutorial-roster-button { min-height: 42px; padding: 8px; border: 1px solid #fed7aa; border-radius: 10px; background: #fff7ed; color: #ea580c; text-align: left; font-size: 12px; font-weight: 700; }
 .tutorial-roster-button.is-picked { background: #f97316; color: #fff; }
 .tutorial-saved-card { display: flex; align-items: center; gap: 20px; padding: 18px; width: 100%; border: 1px solid #d9e2ee; border-radius: 16px; background: white; text-align: left; }
-.tutorial-saved-card img { height: 130px; width: 60px; object-fit: contain; }
 .tutorial-saved-card strong, .tutorial-saved-card small, .tutorial-saved-card b { display: block; margin-top: 7px; }
 .tutorial-saved-card b { color: #f97316; }
 .tutorial-live { display: flex; flex-direction: column; height: 804px; min-height: 0; }
@@ -77,3 +75,5 @@
 .tutorial-guide button { display: block; width: 100%; margin-top: 12px; padding: 10px; border: 0; border-radius: 10px; background: #f97316; color: #fff; font-size: 14px; font-weight: 800; }
 .tutorial-skip { position: absolute; top: 6px; right: 6px; border: 1px solid #cbd8eb; border-radius: 8px; padding: 6px 8px; background: #fff; color: #617087; font-size: 11px; pointer-events: auto; }
 .tutorial-ad-count { display: block; color: #2563eb; margin-top: 12px; font-size: 24px; font-weight: 800; }
+
+.tutorial-body-name { position: absolute; z-index: 0; left: 50%; top: 50%; transform: translate(-50%, -50%); color: #cbd8eb; font-size: 16px; font-weight: 800; letter-spacing: .08em; white-space: nowrap; }

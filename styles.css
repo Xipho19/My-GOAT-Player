@@ -235,20 +235,7 @@ h2 { margin-bottom: 5px; color: var(--blue-dark); font-size: 21px; line-height: 
 /* The career builder keeps every locked value on a visible body location. */
 .dummy-panel { padding-bottom: 13px; }
 .dummy-board { position: relative; height: 440px; overflow: hidden; border: 1px solid #d5deea; border-radius: 9px; background: #fff; }
-.dummy-figure { position: absolute; left: 50%; top: 53px; width: 104px; height: 357px; transform: translateX(-50%); }
-.dummy-image { position: absolute; z-index: 1; left: 50%; top: 17px; width: 128px; height: 407px; transform: translateX(-50%); object-fit: contain; object-position: center; }
-.dummy-head { position: absolute; left: 35px; top: 0; width: 34px; height: 42px; border: 2px solid #6e829d; border-radius: 47% 47% 42% 42%; background: #dfb194; }
-.dummy-neck { position: absolute; left: 42px; top: 36px; width: 20px; height: 22px; background: #d49b7c; }
-.dummy-torso { position: absolute; left: 15px; top: 48px; width: 74px; height: 139px; border: 2px solid #cad3e0; border-radius: 34px 34px 17px 17px; background: linear-gradient(90deg, #eef2f6, #ffffff 48%, #dfe5ed); }
-.dummy-torso::after { position: absolute; left: 34px; top: 10px; width: 3px; height: 112px; content: ""; background: #b9c2d0; opacity: .8; }
-.dummy-arm { position: absolute; top: 62px; width: 19px; height: 143px; border: 2px solid #bf8790; border-radius: 15px; background: #dba486; }
-.dummy-arm-left { left: 0; transform: rotate(7deg); }
-.dummy-arm-right { right: 0; transform: rotate(-7deg); }
-.dummy-leg { position: absolute; top: 177px; width: 27px; height: 160px; border: 2px solid #c5cfdd; border-radius: 8px 8px 15px 15px; background: linear-gradient(90deg, #e6ebf2, #fff); }
-.dummy-leg-left { left: 27px; transform: rotate(2deg); }
-.dummy-leg-right { right: 27px; transform: rotate(-2deg); }
-.dummy-ball { position: absolute; right: -18px; top: 126px; display: grid; place-items: center; width: 38px; height: 38px; border: 2px solid #8d401c; border-radius: 50%; background: #e87e38; color: #7d3519; font-size: 0; }
-.dummy-ball::after { width: 25px; height: 2px; content: ""; background: #7d3519; transform: rotate(38deg); }
+.dummy-name { position: absolute; z-index: 1; left: 50%; top: 50%; transform: translate(-50%, -50%); color: #cbd7e5; font-size: 16px; font-weight: 900; letter-spacing: .1em; white-space: nowrap; }
 .dummy-callout { position: absolute; z-index: 2; width: 91px; min-height: 47px; padding: 7px 6px; border: 1px solid #29415d; border-top: 4px solid #c7b9a9; border-radius: 8px; background: #0b1728; color: #e7edf7; text-align: center; }
 .dummy-callout::after { position: absolute; top: 50%; width: 44px; height: 1px; content: ""; background: #466b99; }
 .dummy-callout span, .dummy-callout strong, .dummy-callout small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -346,7 +333,6 @@ h2 { margin-bottom: 5px; color: var(--blue-dark); font-size: 21px; line-height: 
 .career-screen .dummy-callout.callout-speed { grid-column: 3; grid-row: 5; }
 .career-screen .dummy-callout.callout-rebound::after, .career-screen .dummy-callout.callout-mid::after, .career-screen .dummy-callout.callout-dribble::after, .career-screen .dummy-callout.callout-three::after, .career-screen .dummy-callout.callout-finish::after { right: -39px; width: 39px; }
 .career-screen .dummy-callout.callout-clutch::after, .career-screen .dummy-callout.callout-defense::after, .career-screen .dummy-callout.callout-frame::after, .career-screen .dummy-callout.callout-play::after, .career-screen .dummy-callout.callout-speed::after { left: -39px; width: 39px; }
-.career-screen .dummy-image { top: 8px; width: 102px; height: 270px; }
 .career-screen .dummy-hint { margin-top: 5px; font-size: 9px; }
 .career-screen .finish-button { margin-top: 6px; padding: 8px; font-size: 12px; }
 .career-screen > .back-button { margin-top: 4px; padding: 7px 10px; }
@@ -403,7 +389,6 @@ h2 { margin-bottom: 5px; color: var(--blue-dark); font-size: 21px; line-height: 
 .draft-attribute .attribute-grade { width: 17px; font-family: "Segoe UI", Arial, sans-serif; font-size: 18px; font-weight: 800; font-style: normal; line-height: 1; text-align: center; }
 .draft-card { display: flex; align-items: center; gap: 10px; width: 100%; margin-top: 20px; padding: 9px 11px; border: 1px solid #e5e7eb; border-radius: 9px; background: #fff; text-align: left; }
 .draft-step-10000 .draft-card, .draft-step-10000 .draft-confetti { opacity: 1; transform: none; }
-.draft-card img { width: 48px; height: 68px; object-fit: contain; object-position: center bottom; }
 .draft-card strong, .draft-card span { display: block; }
 .draft-card strong { color: #1e3a8a; font-size: 14px; }
 .draft-card span { margin-top: 4px; color: #6b7280; font-size: 10px; }

@@ -28,7 +28,7 @@
         ${button('draw', s.draws ? '继续抽取球员' : '开始抽取球员')}
       </section><section class="panel tutorial-build-panel">
         <div class="tutorial-summary">已锁定 <b>${Object.keys(s.locked).length}</b> / 10 项<span>球员：重构球员</span></div>
-        <div class="tutorial-body"><img src="assets/player-dummy.png" alt="构造球员立绘"><div class="tutorial-attributes">${keys.map(key => {
+        <div class="tutorial-body"><div class="tutorial-body-name">重构球员</div><div class="tutorial-attributes">${keys.map(key => {
           const d = defs.find(item => item.key === key), item = s.locked[key];
           return `<div class="tutorial-body-attr ${item ? 'is-locked' : ''}"><strong>${d.label}</strong><b>${value(key, item?.value)}</b><small>${escape(item?.name || d.body)}</small></div>`;
         }).join('')}</div></div>
@@ -73,7 +73,7 @@
       ${button('rebuild', s.picked == null ? '选择败方球员后开始重构' : '开始重构球员', 'cta', s.picked == null ? 'disabled' : '')}`;
   }
   function importList() {
-    return `${header('我的球员')}<p class="intro">教程提供一名临时示例球员，正式游戏使用你保存的球员。</p>${button('sample', '<img src="assets/player-dummy.png" alt="示例球员"><span><strong>教程示例球员</strong><small>雷霆 · 小前锋</small><b>90 总评</b></span>', 'tutorial-saved-card')}<p class="note">此示例不会加入你的正式存档。</p>`;
+    return `${header('我的球员')}<p class="intro">教程提供一名临时示例球员，正式游戏使用你保存的球员。</p>${button('sample', '<span><strong>教程示例球员</strong><small>雷霆 · 小前锋</small><b>90 总评</b></span>', 'tutorial-saved-card')}<p class="note">此示例不会加入你的正式存档。</p>`;
   }
   function identity() {
     return `${header('重构球员')}<p class="intro">同一名重构球员，可以选择不同的控制身份。</p><div class="identity-list">${button('identity', '<strong>球员模式</strong><span>选择具体进攻、防守和篮板动作</span><small>不能叫暂停或调整全队战术</small>', 'identity-card', 'data-tutorial-role="player"')}${button('identity', '<strong>教练模式</strong><span>控制节奏、进攻战术与防守对位</span><small>不能操作具体进攻动作</small>', 'identity-card', 'data-tutorial-role="coach"')}</div>`;

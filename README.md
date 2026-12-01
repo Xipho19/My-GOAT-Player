@@ -253,8 +253,7 @@ window.LampsGame.showRewardedVideo({ source: "场景名" })
 │   ├── icons/                 # 模式图标
 │   ├── logos/                 # 球队 Logo
 │   ├── lamps/                 # Lamps 平台能力桥接
-│   ├── game-background.svg    # 游戏背景
-│   └── player-dummy.png       # 球员假人
+│   └── game-background.svg    # 游戏背景
 └── data/
     ├── nba2k27-players.js     # 球员数据（JS 全局变量）
     └── nba2k27_players.csv    # 球员数据（CSV 原始表）
